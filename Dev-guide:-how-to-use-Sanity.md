@@ -25,7 +25,7 @@ If you need to create, update or delete a field (pages, sections, questions, etc
 
 ### Clearviction-next repo
 
-* In the [clearviction-next repo](https://github.com/openseattle/clearviction-next), the `/utils` folder contains files that link the repo to the sanity repo, and also must be updated to match the new schema changes. 
+* In the [clearviction-wa repo](https://github.com/clearviction-devs/clearviction-wa), the `/utils` folder contains files that link the repo to the sanity repo, and also must be updated to match the new schema changes. 
 
 > NOTE: If you create a new object in the schema config file, you will have to update the `/utils` file. However, if you update a nested object, you should not have to make any changes. Ex: in the previous above image, if you added a new field to the feedback object, you would not need to update the file.
 
@@ -62,7 +62,7 @@ Click on `Calculator Page` to view a full list of pages:
 ### To **EDIT** select a page to get started
 
 #### Fill out or update all necessary fields and link any choices:
-   - the title and slug fields should following the naming convention, and can be found on the [wiki page](https://github.com/openseattle/clearviction-sanity/wiki/Calculator-page-naming-convention) and Clearviction Figma design pages.
+   - the title and slug fields should following the naming convention, and can be found on the [wiki page](https://github.com/clearviction-devs/clearviction-sanity/wiki/Calculator-page-naming-convention) and Clearviction Figma design pages.
    - clicking generate will create a slug based on the title.
    - the boolean flag fields are used to determine how pages are displayed, so be sure to select all that apply.
 
