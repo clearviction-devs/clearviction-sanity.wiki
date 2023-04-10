@@ -2,7 +2,7 @@
 
 ## Config in the Sanity repo
 
-In the [Sanity repo](https://github.com/openseattle/clearviction-sanity), the `./schemas` folder, live all of the Sanity config schemas, which are Javascript objects that describe the shape of all of the configuration objects, and calculator page fields.
+In the [Sanity repo](https://github.com/clearviction-devs/clearviction-sanity), the `./schemas` folder, live all of the Sanity config schemas, which are Javascript objects that describe the shape of all of the configuration objects, and calculator page fields.
 
 <img src="https://res.cloudinary.com/eleni/image/upload/v1679429293/379ff76235f94645e5699e24ac54c774_ju5xg7.png" width="300" />
 
