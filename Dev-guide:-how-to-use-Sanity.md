@@ -83,3 +83,13 @@ You will need to download them to your local environment from the drive, and the
 Once your changes to a page are ready to be published, click the green Publish button:
 
 <img src="https://res.cloudinary.com/eleni/image/upload/v1679425194/32a0ad452e653f07d909919d6dc9026b_qd2gll.png" width="500" />
+
+## Check your work
+
+1. Visit `https://review.clearviction.org` to check your changes. 
+> Note: changes will take about 5 minutes to deploy and apply to the review site.
+
+## Request review
+
+- **Current guidance:** ask a developer in Tech Foundations, who are the permitted reviewers for Github repository changes, to review your work
+- If changes are accepted, developers will run a `CURL` command, which will hit a webhook and trigger a redeploy of the production site
