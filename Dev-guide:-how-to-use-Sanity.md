@@ -23,7 +23,7 @@ If you need to create, update or delete a field (pages, sections, questions, etc
 * Login to Sanity CLI with the same login as Sanity Studio `sanity login`, and follow prompts.
 * Run `sanity deploy`
 
-### Clearviction-next repo
+### Clearviction-wa repo
 
 * In the [clearviction-wa repo](https://github.com/clearviction-devs/clearviction-wa), the `/utils` folder contains files that link the repo to the sanity repo, and also must be updated to match the new schema changes. 
 
