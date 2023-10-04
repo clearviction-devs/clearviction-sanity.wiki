@@ -13,7 +13,7 @@ If you need to create, update or delete a field (pages, sections, questions, etc
 ### Deploy repo changes
 
 1. Commit and push your changes, open a PR, and have it reviewed
-2. Merge changes to main
+2. Have the changes merged to main
 
 ## Syncing changes
 
