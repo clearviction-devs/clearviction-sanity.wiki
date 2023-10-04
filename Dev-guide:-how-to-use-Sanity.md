@@ -32,7 +32,7 @@ If you need to create, update or delete a field (pages, sections, questions, etc
 <img src="https://res.cloudinary.com/eleni/image/upload/v1679430387/f3f262b210b8f59e40ad5a724d6e8796_esknyo.png" width="800" />
 
 * Commit and push your changes, open a PR, and have it reviewed
-* Merge changes to main
+* Have the changes merged to main
 
   > Now you are ready to work with the Sanity Studio CMS 🥳
 
