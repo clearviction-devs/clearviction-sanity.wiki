@@ -1,6 +1,6 @@
 ## Get permissions
 
-First you will need to request Editor permissions on [Sanity Studio](https://clearviction.sanity.studio/desk) from the Tech Foundations. They will send you a confirmation email via your Clearviction google account.
+First you will need to request Editor permissions on [Sanity Studio](https://clearviction.sanity.studio/desk) from the Tech Foundations team. They will send you a confirmation email via your Clearviction google account.
 
 ## Login
 
@@ -16,8 +16,8 @@ Click on `Calculator Page` to view a full list of pages:
 
 ### To **EDIT** a page:
 
-* Find the page by its name, the naming convention is detailed on the main page, as well as in the Figma design file.
-* When you click to open it, there are many fields that can be edited. It is important to understand that any changes that are published will be immediately deployed live to the website, so work carefully.
+* Find the page by its name, the naming convention is detailed on the naming convention wiki page, as well as in the Figma design file.
+* When you click to open it, there are many fields that can be edited.
 
 <img src="https://res.cloudinary.com/eleni/image/upload/v1679425086/7393b595d6b2f67764f74a0ce42508f3_fzwyf2.png" alt=""  height="700" />
 
