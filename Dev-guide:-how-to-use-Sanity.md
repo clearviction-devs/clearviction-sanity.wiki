@@ -84,10 +84,20 @@ Once your changes to a page are ready to be published, click the green Publish b
 
 <img src="https://res.cloudinary.com/eleni/image/upload/v1679425194/32a0ad452e653f07d909919d6dc9026b_qd2gll.png" width="500" />
 
-## Check your work
+## Check Your Work
 
-1. Visit `https://review.clearviction.org` to check your changes. 
-> Note: changes will take about 5 minutes to deploy and apply to the review site.
+Depending on the branch you're currently working on, follow the appropriate steps below:
+
+1. **Staging Branch Build:**
+   - If you're working on the staging branch, review your changes using the review site.
+     - Visit `https://review.clearviction.org`.
+     - Note: Sanity changes will take about 5 minutes to deploy and apply to the review site.
+
+2. **Local Preview (for Sanity changes on a different branch):**
+   - Run `npm run dev` in your terminal
+   - Visit `http://localhost:3000` to preview your changes.
+   - Sanity changes should become visible within a few seconds after running the command.
+
 
 ## Request review
 
