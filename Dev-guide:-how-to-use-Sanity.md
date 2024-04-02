@@ -86,18 +86,17 @@ Once your changes to a page are ready to be published, click the green Publish b
 
 ## Check Your Work
 
-Depending on the branch you're currently working on, follow the appropriate steps below:
+1. **Local Development:**
+   - Ensure you're in the correct branch of the `clearviction-wa` repository.
+   - Run `npm run dev` in your terminal to start the development server.
+   - Open `http://localhost:3000` in your web browser to review and test your changes locally.
 
-1. **Staging Branch Build:**
-   - If you're working on the staging branch, review your changes using the review site.
-     - Visit `https://review.clearviction.org`.
-     - Note: Sanity changes will take about 5 minutes to deploy and apply to the review site.
+2. **Using the Review Site:**
+   Visit the [review site](https://review.clearviction.org) to inspect your Sanity changes. Please note that it may take up to 5 minutes for your changes to appear on the review site after publishing.
 
-2. **Local Preview (for Sanity changes on a different branch):**
-   - Run `npm run dev` in your terminal
-   - Visit `http://localhost:3000` to preview your changes.
-   - Sanity changes should become visible within a few seconds after running the command.
-
+   > **Note:** The review site is a staging environment separate from the main site ([clearviction.org](https://clearviction.org)). Its purpose is to facilitate the review of Sanity changes without affecting the live site.
+   >
+   > **Warning:** The main site undergoes a rebuild every 2 weeks through a predefined mechanism, which also publishes changes from the review site. As a result, your Sanity changes might inadvertently appear on the main site if it's rebuilt during this process.
 
 ## Request review
 
